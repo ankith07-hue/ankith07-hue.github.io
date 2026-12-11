@@ -1,10 +1,28 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Video production">
-  <rect x="14" y="26" width="92" height="68" rx="10" fill="#1f1b18"/>
-  <rect x="14" y="26" width="92" height="68" rx="10" fill="none" stroke="#e9e4da" stroke-width="3"/>
-  <g fill="#e9e4da">
-    <rect x="22" y="32" width="8" height="5" rx="1.5"/><rect x="38" y="32" width="8" height="5" rx="1.5"/><rect x="54" y="32" width="8" height="5" rx="1.5"/><rect x="70" y="32" width="8" height="5" rx="1.5"/><rect x="86" y="32" width="8" height="5" rx="1.5"/>
-    <rect x="22" y="83" width="8" height="5" rx="1.5"/><rect x="38" y="83" width="8" height="5" rx="1.5"/><rect x="54" y="83" width="8" height="5" rx="1.5"/><rect x="70" y="83" width="8" height="5" rx="1.5"/><rect x="86" y="83" width="8" height="5" rx="1.5"/>
+  <!-- film reel behind -->
+  <circle cx="92" cy="40" r="20" fill="#0a0a0a" stroke="#e9e4da" stroke-width="3"/>
+  <g fill="#1f1b18" stroke="#e9e4da" stroke-width="1.5">
+    <circle cx="92" cy="29" r="4.5"/><circle cx="102.5" cy="36.6" r="4.5"/><circle cx="98.5" cy="48.9" r="4.5"/><circle cx="85.5" cy="48.9" r="4.5"/><circle cx="81.5" cy="36.6" r="4.5"/>
   </g>
-  <circle cx="60" cy="60" r="15" fill="#d4502a"/>
-  <path d="M55 52.5v15l12-7.5z" fill="#0a0a0a"/>
+  <circle cx="92" cy="40" r="3" fill="#d4502a"/>
+
+  <!-- clapperboard arm, opened -->
+  <g transform="rotate(-14 12 38)">
+    <rect x="12" y="25" width="74" height="13" rx="3" fill="#e9e4da"/>
+    <path d="M24 25l-8 13h9l8-13zM42 25l-8 13h9l8-13zM60 25l-8 13h9l8-13zM78 25l-8 13h8l6-10v-3z" fill="#0a0a0a"/>
+  </g>
+  <!-- clapperboard body -->
+  <rect x="12" y="40" width="74" height="56" rx="6" fill="#1f1b18" stroke="#e9e4da" stroke-width="3"/>
+  <g stroke="#e9e4da" stroke-width="3" stroke-linecap="round" opacity=".4">
+    <path d="M21 52h18M47 52h30M21 62h14"/>
+  </g>
+  <circle cx="58" cy="76" r="11" fill="#d4502a"/>
+  <path d="M54.5 70.5v11l9-5.5z" fill="#0a0a0a"/>
+  <!-- REC light -->
+  <circle cx="24" cy="84" r="3.5" fill="#e0794f"/>
+
+  <!-- edit timeline -->
+  <rect x="12" y="104" width="96" height="4" rx="2" fill="#e9e4da" opacity=".25"/>
+  <rect x="12" y="104" width="54" height="4" rx="2" fill="#d4502a"/>
+  <circle cx="66" cy="106" r="5" fill="#e9e4da"/>
 </svg>

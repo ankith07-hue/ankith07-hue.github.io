@@ -1,9 +1,33 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Tender writing">
-  <path d="M30 14h44l18 18v74H30z" fill="#1f1b18" stroke="#e9e4da" stroke-width="3" stroke-linejoin="round"/>
-  <path d="M74 14v18h18" fill="none" stroke="#e9e4da" stroke-width="3" stroke-linejoin="round"/>
-  <g stroke="#e9e4da" stroke-width="3" stroke-linecap="round" opacity=".45">
-    <path d="M42 46h36M42 56h36M42 66h24"/>
+  <!-- second page behind -->
+  <path d="M18 20h44l16 16v72H18z" fill="#2a2622" stroke="#e9e4da" stroke-width="2" stroke-linejoin="round" opacity=".6" transform="rotate(-8 48 64)"/>
+  <!-- proposal page -->
+  <path d="M28 12h44l18 18v80H28z" fill="#1f1b18" stroke="#e9e4da" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M72 12v18h18" fill="none" stroke="#e9e4da" stroke-width="3" stroke-linejoin="round"/>
+  <!-- title -->
+  <rect x="36" y="22" width="28" height="5" rx="2.5" fill="#d4502a"/>
+  <!-- checklist: requirements met -->
+  <g fill="none" stroke="#e9e4da" stroke-width="2">
+    <rect x="36" y="38" width="8" height="8" rx="2"/>
+    <rect x="36" y="52" width="8" height="8" rx="2"/>
+    <rect x="36" y="66" width="8" height="8" rx="2"/>
   </g>
-  <circle cx="82" cy="86" r="15" fill="#d4502a"/>
-  <path d="M75 86l5 5 9-10" fill="none" stroke="#0a0a0a" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="none" stroke="#d4502a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M37.5 42l2 2 4-5"/><path d="M37.5 56l2 2 4-5"/>
+  </g>
+  <g stroke="#e9e4da" stroke-width="3" stroke-linecap="round" opacity=".45">
+    <path d="M50 42h30M50 56h24M50 70h28M36 84h20"/>
+  </g>
+  <!-- approval seal with ribbons -->
+  <path d="M74 100l-4 16 8-4 4 7 4-15z" fill="#a83a1c"/>
+  <path d="M90 100l4 16-8-4-4 7-4-15z" fill="#a83a1c"/>
+  <circle cx="82" cy="94" r="15" fill="#d4502a"/>
+  <circle cx="82" cy="94" r="10.5" fill="none" stroke="#0a0a0a" stroke-width="1.5" opacity=".5"/>
+  <path d="M76.5 94l4 4 7-8" fill="none" stroke="#0a0a0a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- pen -->
+  <g transform="translate(102 14) rotate(28)">
+    <rect x="-4" y="0" width="8" height="42" rx="2" fill="#e9e4da"/>
+    <rect x="-4" y="8" width="8" height="4" fill="#a83a1c"/>
+    <path d="M-4 42L0 52l4-10z" fill="#d4502a"/>
+  </g>
 </svg>
