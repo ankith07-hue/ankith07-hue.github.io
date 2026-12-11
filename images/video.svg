@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Video production">
+  <rect x="14" y="26" width="92" height="68" rx="10" fill="#1f1b18"/>
+  <rect x="14" y="26" width="92" height="68" rx="10" fill="none" stroke="#e9e4da" stroke-width="3"/>
+  <g fill="#e9e4da">
+    <rect x="22" y="32" width="8" height="5" rx="1.5"/><rect x="38" y="32" width="8" height="5" rx="1.5"/><rect x="54" y="32" width="8" height="5" rx="1.5"/><rect x="70" y="32" width="8" height="5" rx="1.5"/><rect x="86" y="32" width="8" height="5" rx="1.5"/>
+    <rect x="22" y="83" width="8" height="5" rx="1.5"/><rect x="38" y="83" width="8" height="5" rx="1.5"/><rect x="54" y="83" width="8" height="5" rx="1.5"/><rect x="70" y="83" width="8" height="5" rx="1.5"/><rect x="86" y="83" width="8" height="5" rx="1.5"/>
+  </g>
+  <circle cx="60" cy="60" r="15" fill="#d4502a"/>
+  <path d="M55 52.5v15l12-7.5z" fill="#0a0a0a"/>
+</svg>

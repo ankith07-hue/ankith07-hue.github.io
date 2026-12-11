@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="Ankith Alex logo">
+  <!-- Monogram: two overlapping A's inside a viewfinder frame -->
+  <rect width="48" height="48" rx="12" fill="#e9e4da"/>
+  <path d="M10 15V10h5M33 10h5v5M38 33v5h-5M15 38h-5v-5" fill="none" stroke="#d4502a" stroke-width="2" stroke-linecap="round"/>
+  <path d="M14.5 33 21 15l6.5 18M17 26.5h8" fill="none" stroke="#0a0a0a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M22.5 33 29 15l6.5 18M25 26.5h8" fill="none" stroke="#d4502a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

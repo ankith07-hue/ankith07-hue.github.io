@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Fashion photography">
+  <path d="M42 36l6-9h24l6 9" fill="none" stroke="#e9e4da" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="16" y="36" width="88" height="58" rx="10" fill="#1f1b18" stroke="#e9e4da" stroke-width="3"/>
+  <circle cx="60" cy="65" r="19" fill="#0a0a0a" stroke="#e9e4da" stroke-width="3"/>
+  <circle cx="60" cy="65" r="10" fill="#d4502a"/>
+  <circle cx="56" cy="61" r="3" fill="#0a0a0a"/>
+  <rect x="86" y="44" width="10" height="6" rx="2" fill="#d4502a"/>
+</svg>
